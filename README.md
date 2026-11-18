@@ -4,6 +4,10 @@
 
 **Git-Ritual** est un outil interactif en ligne de commande (Python + Rich) qui automatise le « rituel » pour publier un projet sur GitHub depuis Termux : identité Git, clé SSH, dépôt local, commit, adresse distante, envoi, et réparation automatique des erreurs classiques.
 
+<p align="center">
+  <img src="ritual.png" width="400" alt="Menu">
+</p>
+
 ## Ce qu'il fait à votre place
 
 | Menu | Action |
